@@ -16,7 +16,7 @@ $LAST_BACKUP = Get-ChildItem $BACKUP_DIR -Filter "*.backup" |
                Select-Object -First 1
 
 if ($null -eq $LAST_BACKUP) {
-    Write-Output "❌ Aucun backup trouvé"
+    Write-Output "Aucun backup trouvé"
     exit 1
 }
 
