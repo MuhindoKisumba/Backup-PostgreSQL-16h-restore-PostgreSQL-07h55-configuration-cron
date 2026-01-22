@@ -3,7 +3,7 @@
 chmod +x backup_postgres.ps1
 chmod +x restore_postgres.ps1
 
-# Planification avec CRON ⏰ (OBLIGATOIRE)
+# Planification avec CRON  (OBLIGATOIRE)
 # ----------------------------------------
 crontab -e
 
